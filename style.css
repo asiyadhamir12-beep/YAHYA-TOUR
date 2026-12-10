@@ -926,7 +926,7 @@ h1, h2, h3, h4 {
 .floating-whatsapp {
     position: fixed;
     bottom: 24px;
-    right: 24px;
+    left: 24px;
     background: var(--whatsapp);
     color: var(--white);
     padding: 14px 22px;
@@ -1199,7 +1199,7 @@ section[id] {
 
 .floating-whatsapp {
     bottom: max(24px, env(safe-area-inset-bottom));
-    right: max(24px, env(safe-area-inset-right));
+    left: max(24px, env(safe-area-inset-left));
 }
 
 @media (max-width: 992px) {
@@ -1279,7 +1279,7 @@ section[id] {
     }
 
     .floating-whatsapp {
-        right: 16px;
+        left: max(16px, env(safe-area-inset-left));
         bottom: max(16px, env(safe-area-inset-bottom));
         padding: 12px 17px;
     }
