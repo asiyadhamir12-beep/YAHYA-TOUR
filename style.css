@@ -991,26 +991,43 @@ h1, h2, h3, h4 {
 
 /* Responsive */
 @media (max-width: 992px) {
+    .nav-container {
+        position: relative;
+    }
+
     .nav-links {
-        position: fixed;
-        top: 72px;
-        right: -100%;
-        width: 270px;
-        height: calc(100vh - 72px);
+        position: absolute;
+        top: calc(100% + 8px);
+        right: 0;
+        width: min(86vw, 340px);
+        max-height: calc(100vh - 120px);
+        max-height: calc(100dvh - 120px);
         background: var(--white);
         flex-direction: column;
-        align-items: flex-start;
-        padding: 30px;
+        align-items: stretch;
+        gap: 8px;
+        padding: 16px;
         box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
-        transition: right 0.3s ease;
+        border: 1px solid rgba(5, 59, 80, 0.08);
+        border-radius: 14px;
+        overflow-y: auto;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateX(calc(100% + 5vw));
+        transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+        z-index: 1001;
     }
 
     .nav-links.active {
-        right: 0;
+        opacity: 1;
+        visibility: visible;
+        transform: translateX(0);
     }
 
     .mobile-toggle {
         display: block;
+        position: relative;
+        z-index: 1002;
     }
 
     .booking-wrapper {
@@ -1186,14 +1203,14 @@ section[id] {
 }
 
 @media (max-width: 992px) {
-    .nav-links {
-        width: min(86vw, 340px);
-        gap: 18px;
-        overflow-y: auto;
-    }
-
     .nav-links a:not(.btn-nav) {
         width: 100%;
+        padding: 10px 12px;
+    }
+
+    .nav-links .btn-nav {
+        width: 100%;
+        text-align: center;
     }
 
     .footer-grid {
