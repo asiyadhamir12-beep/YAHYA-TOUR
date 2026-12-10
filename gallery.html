@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A look at real moments from Yahya Tour & Safari experiences in Zanzibar, from local cooking and fresh seafood to island wildlife.">
+    <meta name="theme-color" content="#053B50">
     <title>Gallery | Yahya Tour &amp; Safari Zanzibar</title>
     <link rel="icon" type="image/png" href="image/logo3.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,228 +13,105 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>    <div class="top-bar">
+<body>
+    <div class="top-bar">
         <div class="container top-bar-inner">
             <span><i class="fa-solid fa-location-dot"></i> Stone Town, Zanzibar, Tanzania</span>
-            <span><i class="fa-brands fa-whatsapp"></i> 24/7 Instant Booking: +255 658 443 203</span>
+            <a href="https://wa.me/255658443203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Local help, whenever you need it: +255 658 443 203</a>
         </div>
     </div>
     <header class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="index.html" class="logo">
+            <a href="index.html" class="logo" aria-label="Yahya Tour & Safari home">
                 <img class="brand-logo" src="image/logo3.png" alt="Yahya Tour &amp; Safari Zanzibar">
                 <span class="logo-text"><span class="brand-main">YAHYA</span><span class="brand-sub">TOUR &amp; SAFARI</span></span>
             </a>
             <nav class="nav-links" id="navLinks" aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="tours.html">Tour</a>
-                <a href="index.html#contact">Contact</a>
+                <a href="gallery.html" aria-current="page">Gallery</a>
                 <a href="transport.html">Transport</a>
                 <a href="index.html#about">About Us</a>
             </nav>
-            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
     </header>
+
     <main>
-<section class="section" id="gallery">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Captured Moments</span>
-                <h2>Photo Gallery</h2>
-                <p>Highlights from our guest adventures across Zanzibar, including photos from our own collection.</p>
-            </div>
-
-            <!-- Interactive Filter Tabs -->
-            <div class="gallery-filters">
-                <button class="filter-btn active" data-filter="all">All Adventures (36)</button>
-                <button class="filter-btn" data-filter="nakupenda">Nakupenda & Prison Island</button>
-                <button class="filter-btn" data-filter="spice">Spice Tour</button>
-                <button class="filter-btn" data-filter="stonetown">Stone Town</button>
-                <button class="filter-btn" data-filter="our-photos">Our Photos</button>
-            </div>
-
-            <div class="gallery-grid" id="galleryGrid">
-                <div class="gallery-item" data-category="nakupenda">
-                    <img src="image/picha-zangu-01.jpg" alt="Nakupenda Sandbank Turquoise Waters" loading="lazy">
-                    <div class="gallery-overlay"><span>Nakupenda Sandbank Turquoise Waters</span><h4>Nakupenda Sandbank</h4></div>
+        <section class="section gallery-page" id="gallery" aria-labelledby="gallery-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">A glimpse of island life</span>
+                    <h1 id="gallery-title">Little moments, lasting memories</h1>
+                    <p>Meet the people, flavours, and wildlife that make a Zanzibar visit special. Explore a few moments from our local experiences; select any photo to see it up close.</p>
                 </div>
-                <div class="gallery-item" data-category="nakupenda">
-                    <img src="image/picha-zangu-02.jpg" alt="Fresh Seafood Platter" loading="lazy">
-                    <div class="gallery-overlay"><span>Fresh Seafood Platter</span><h4>Fresh Seafood Feast</h4></div>
+                <div class="gallery-grid" id="galleryGrid" aria-label="Photos from Zanzibar experiences">
+                    <button class="gallery-item" type="button" aria-label="View a group learning to prepare a local meal">
+                        <img src="image/gallary/gallary1.jpg" alt="Visitors learning to prepare food during a local cooking experience" loading="lazy">
+                        <div class="gallery-overlay"><span>Shared island traditions</span><strong>Cooking together</strong></div>
+                    </button>
+                    <button class="gallery-item" type="button" aria-label="View visitors sharing a fresh coconut">
+                        <img src="image/gallary/gallary2.jpg" alt="Visitors sharing a fresh coconut in a leafy island setting" loading="lazy">
+                        <div class="gallery-overlay"><span>A taste of the tropics</span><strong>Fresh coconut break</strong></div>
+                    </button>
+                    <button class="gallery-item" type="button" aria-label="View giant tortoises in Zanzibar">
+                        <img src="image/gallary/gallary3.jpg" alt="Aldabra giant tortoises at an island sanctuary" loading="lazy">
+                        <div class="gallery-overlay"><span>Island wildlife</span><strong>Meet the giant tortoises</strong></div>
+                    </button>
+                    <button class="gallery-item" type="button" aria-label="View a hands-on local cooking experience">
+                        <img src="image/gallary/gallary4.jpg" alt="Visitors preparing local ingredients together during a cooking experience" loading="lazy">
+                        <div class="gallery-overlay"><span>Learn by doing</span><strong>Local flavours, made together</strong></div>
+                    </button>
+                    <button class="gallery-item" type="button" aria-label="View a seafood lunch by the shore">
+                        <img src="image/gallary/gallary5.jpg" alt="Guests enjoying a seafood spread beside the Zanzibar coast" loading="lazy">
+                        <div class="gallery-overlay"><span>Good food by the sea</span><strong>A fresh island feast</strong></div>
+                    </button>
+                    <button class="gallery-item" type="button" aria-label="View more giant tortoises at the sanctuary">
+                        <img src="image/gallary/gallary6.jpg" alt="Giant tortoises resting together at a sanctuary" loading="lazy">
+                        <div class="gallery-overlay"><span>Slow down and look closer</span><strong>Aldabra tortoise sanctuary</strong></div>
+                    </button>
                 </div>
-                <div class="gallery-item" data-category="nakupenda">
-                    <img src="image/picha-zangu-03.jpg" alt="Tropical Island Fruits" loading="lazy">
-                    <div class="gallery-overlay"><span>Tropical Island Fruits</span><h4>Tropical Beach Fruits</h4></div>
-                </div>
-                <div class="gallery-item" data-category="nakupenda">
-                    <img src="image/picha-zangu-04.jpg" alt="Guests Enjoying Lunch on Nakupenda" loading="lazy">
-                    <div class="gallery-overlay"><span>Guests Enjoying Lunch on Nakupenda</span><h4>Island Picnic Lunch</h4></div>
-                </div>
-                <div class="gallery-item" data-category="nakupenda">
-                    <img src="image/picha-zangu-05.jpg" alt="Prison Island Giant Tortoise" loading="lazy">
-                    <div class="gallery-overlay"><span>Prison Island Giant Tortoise</span><h4>Prison Island Giant Tortoise</h4></div>
-                </div>
-                <div class="gallery-item" data-category="nakupenda">
-                    <img src="image/picha-zangu-06.jpg" alt="Tortoise Sanctuary" loading="lazy">
-                    <div class="gallery-overlay"><span>Tortoise Sanctuary</span><h4>Aldabra Tortoise Sanctuary</h4></div>
-                </div>
-                <div class="gallery-item" data-category="spice">
-                    <img src="image/picha-zangu-07.jpg" alt="Spice Tour Guests" loading="lazy">
-                    <div class="gallery-overlay"><span>Spice Tour Guests</span><h4>Zanzibar Spice Farm</h4></div>
-                </div>
-                <div class="gallery-item" data-category="spice">
-                    <img src="image/picha-zangu-08.jpg" alt="Coconut Climber" loading="lazy">
-                    <div class="gallery-overlay"><span>Coconut Climber</span><h4>Coconut Climbing Show</h4></div>
-                </div>
-                <div class="gallery-item" data-category="spice">
-                    <img src="image/picha-zangu-09.jpg" alt="Swahili Cooking Class" loading="lazy">
-                    <div class="gallery-overlay"><span>Swahili Cooking Class</span><h4>Traditional Cooking Class</h4></div>
-                </div>
-                <div class="gallery-item" data-category="spice">
-                    <img src="image/picha-zangu-10.jpg" alt="Organic Zanzibar Spices" loading="lazy">
-                    <div class="gallery-overlay"><span>Organic Zanzibar Spices</span><h4>Organic Zanzibar Spices</h4></div>
-                </div>
-                <div class="gallery-item" data-category="stonetown">
-                    <img src="image/36309f7c-a893-4266-afcb-14f71f70af3c.jpg" alt="Stone Town Old Fort" loading="lazy">
-                    <div class="gallery-overlay"><span>Stone Town Old Fort</span><h4>Old Fort & House of Wonders</h4></div>
-                </div>
-                <div class="gallery-item" data-category="stonetown">
-                    <img src="image/5170118f-5e74-44b0-81e5-38111c59ee00.jpg" alt="Carved Zanzibar Door" loading="lazy">
-                    <div class="gallery-overlay"><span>Carved Zanzibar Door</span><h4>Historic Zanzibar Door</h4></div>
-                </div>
-                <div class="gallery-item" data-category="stonetown">
-                    <img src="image/88597898-e713-4d90-a399-fdd358b44e7e.jpg" alt="Anglican Cathedral Stone Town" loading="lazy">
-                    <div class="gallery-overlay"><span>Anglican Cathedral Stone Town</span><h4>Anglican Cathedral</h4></div>
-                </div>
-                <div class="gallery-item" data-category="stonetown">
-                    <img src="image/a155c6fa-b0d4-433a-a704-646448d2f1ae.jpg" alt="Darajani Market" loading="lazy">
-                    <div class="gallery-overlay"><span>Darajani Market</span><h4>Darajani Bazaar</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-01.jpg" alt="Yahya Tour &amp; Safari photo 1" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 1</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-02.jpg" alt="Yahya Tour &amp; Safari photo 2" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 2</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-03.jpg" alt="Yahya Tour &amp; Safari photo 3" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 3</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-04.jpg" alt="Yahya Tour &amp; Safari photo 4" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 4</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-05.jpg" alt="Yahya Tour &amp; Safari photo 5" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 5</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-06.jpg" alt="Yahya Tour &amp; Safari photo 6" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 6</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-07.jpg" alt="Yahya Tour &amp; Safari photo 7" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 7</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-08.jpg" alt="Yahya Tour &amp; Safari photo 8" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 8</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/pichs-zangu08.jpg" alt="Yahya Tour &amp; Safari photo 9" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 9</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/picha-zangu-10.jpg" alt="Yahya Tour &amp; Safari photo 10" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 10</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/36309f7c-a893-4266-afcb-14f71f70af3c.jpg" alt="Yahya Tour &amp; Safari photo 11" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 11</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/pichs-zangu08.jpg" alt="Yahya Tour &amp; Safari photo 12" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 12</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/5170118f-5e74-44b0-81e5-38111c59ee00.jpg" alt="Yahya Tour &amp; Safari photo 13" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 13</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/88597898-e713-4d90-a399-fdd358b44e7e.jpg" alt="Yahya Tour &amp; Safari photo 14" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 14</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/a155c6fa-b0d4-433a-a704-646448d2f1ae.jpg" alt="Yahya Tour &amp; Safari photo 15" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 15</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/bca17bf7-65a8-45c8-9e10-5e2b817a30ea.jpg" alt="Yahya Tour &amp; Safari photo 16" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 16</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/c8fbc423-20ff-4960-af43-fef4be5e1e4a.jpg" alt="Yahya Tour &amp; Safari photo 17" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 17</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/c50b1095-d8c5-4b09-9761-493ce84c8132.jpg" alt="Yahya Tour &amp; Safari photo 18" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 18</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/c4618fb8-6a00-4e0d-ab56-1ef52b9d2438.jpg" alt="Yahya Tour &amp; Safari photo 19" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 19</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/e6ad4dd7-1612-4af0-b384-7dee6dcd763d.jpg" alt="Yahya Tour &amp; Safari photo 20" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 20</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/f8683cba-819c-4a44-b038-cecd75cb09c3.jpg" alt="Yahya Tour &amp; Safari photo 21" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 21</h4></div>
-                </div>
-                <div class="gallery-item" data-category="our-photos">
-                    <img src="image/fb2dfaac-bb94-4af8-b7b1-d3c573787929.jpg" alt="Yahya Tour &amp; Safari photo 22" loading="lazy">
-                    <div class="gallery-overlay"><span>Yahya Tour &amp; Safari</span><h4>Our Photo 22</h4></div>
+                <div class="section-cta">
+                    <a class="btn btn-primary" href="tours.html">Find an experience of your own <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
     </main>
+
     <footer class="footer">
         <div class="container footer-grid">
             <div class="footer-brand">
                 <a class="footer-logo" href="index.html"><img src="image/logo3.png" alt=""><span><strong>YAHYA</strong><span>TOUR &amp; SAFARI ZANZIBAR</span></span></a>
-                <p>Discover Zanzibar and Tanzania through unforgettable tours, private transfers, and authentic local adventures.</p>
+                <p>Discover the warmth, wild beauty, and rich heritage of Zanzibar through local tours, comfortable transfers, and experiences to remember.</p>
             </div>
             <div class="footer-links">
-                <h3>Quick Links</h3>
+                <h3>Explore</h3>
                 <a href="index.html">Home</a>
-                <a href="tours.html">Tours &amp; Safari</a>
+                <a href="tours.html">Island tours</a>
                 <a href="transport.html">Transport</a>
-                <a href="gallery.html">Gallery</a>
+                <a href="index.html#about">About us</a>
+                <a href="index.html#booking">Make an enquiry</a>
             </div>
             <div class="footer-contact" id="contact">
-                <h3>Contact Us</h3>
+                <h3>Get in touch</h3>
                 <a href="https://wa.me/255658443203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>+255 658 443 203</span></a>
                 <p><i class="fa-solid fa-location-dot"></i><span>Stone Town, Zanzibar, Tanzania</span></p>
-                <p><i class="fa-solid fa-clock"></i><span>Available 24 hours / 7 days</span></p>
+                <p><i class="fa-solid fa-clock"></i><span>Contact us any time</span></p>
             </div>
         </div>
         <div class="container footer-bottom">
-            <p>&copy; 2026 YAHYA TOUR &amp; SAFARI ZANZIBAR. All Rights Reserved.</p>
-            <a href="#">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            <p>&copy; 2026 Yahya Tour &amp; Safari Zanzibar. All rights reserved.</p>
+            <a href="#gallery">Back to top <i class="fa-solid fa-arrow-up"></i></a>
         </div>
     </footer>
-    <a href="https://wa.me/255658443203?text=Hello%20Yahya%20Tour%20%26%20Safari!%20I%20would%20like%20to%20inquire%20about%20a%20tour%20in%20Zanzibar." class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i><span>Chat With Us</span>
+    <a href="https://wa.me/255658443203?text=Hello%20Yahya%20Tour%20%26%20Safari!%20I%20would%20like%20to%20ask%20about%20a%20Zanzibar%20experience." class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with Yahya Tour & Safari on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i><span>Chat with us</span>
     </a>
-<div class="lightbox" id="lightbox">
-        <span class="lightbox-close" id="lightboxClose">&times;</span>
-        <img class="lightbox-img" id="lightboxImg" src="" alt="Preview">
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo preview">&times;</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Photo preview">
         <p class="lightbox-caption" id="lightboxCaption"></p>
     </div>
     <script src="sceipt.js"></script>
