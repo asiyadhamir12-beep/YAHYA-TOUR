@@ -120,7 +120,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             // Format clean WhatsApp message
             const message =
-                `*NEW BOOKING REQUEST - YAHYA TOUR & SAFARI*\n\n` +
+                `*NEW BOOKING REQUEST - YAHYA WZ ADVENTURES & SAFARIS*\n\n` +
                 `*Name:* ${fullName}\n` +
                 `*Service / Tour:* ${tour}\n` +
                 `*Date:* ${date}\n` +
