@@ -3,236 +3,187 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Yahya Tour &amp; Safari Zanzibar</title>
+    <meta name="description" content="Discover Zanzibar with Yahya Tour & Safari. Book island excursions, local experiences, private transfers and unforgettable adventures with a trusted local team.">
+    <meta name="theme-color" content="#053B50">
+    <title>Yahya Tour &amp; Safari | Discover Zanzibar with a Local</title>
+    <link rel="icon" type="image/png" href="image/logo3.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>    <div class="top-bar">
+<body>
+    <div class="top-bar">
         <div class="container top-bar-inner">
             <span><i class="fa-solid fa-location-dot"></i> Stone Town, Zanzibar, Tanzania</span>
-            <span><i class="fa-brands fa-whatsapp"></i> 24/7 Instant Booking: +255 658 443 203</span>
+            <a href="https://wa.me/255658443203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Local help, whenever you need it: +255 658 443 203</a>
         </div>
     </div>
     <header class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="index.html" class="logo">
-                <span class="logo-icon"><i class="fa-solid fa-compass"></i></span>
-                <div class="logo-text"><span class="brand-main">YAHYA WZ</span><span class="brand-sub"> ADVENTURES &amp; SAFARIS </span></div>
+            <a href="index.html" class="logo" aria-label="Yahya Tour & Safari home">
+                <img class="brand-logo" src="image/logo3.png" alt="Yahya Tour &amp; Safari Zanzibar">
+                <span class="logo-text"><span class="brand-main">YAHYA</span><span class="brand-sub">TOUR &amp; SAFARI</span></span>
             </a>
             <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-                <a href="index.html">Home</a>
-                <a href="tours.html">Tours &amp; Safari</a>
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="tours.html">Tour</a>
+                <a href="#contact">Contact</a>
                 <a href="transport.html">Transport</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="index.html#booking" class="btn-nav">Book Now</a>
+                <a href="#about">About Us</a>
             </nav>
-            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
     </header>
+
     <main>
-<section class="hero" id="home">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <span class="hero-badge"><i class="fa-solid fa-star"></i> Authentic Zanzibar & Tanzania Experiences</span>
-            <h1>Explore the Magic of <span>Zanzibar</span></h1>
-            <p>Nakupenda Sandbank, Prison Island, Spice Farm Tours, Stone Town City Tours, Airport Transfers & Mainland Safaris.</p>
-            <div class="hero-actions">
-                <a href="#booking" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Your Adventure</a>
-                <a href="tours.html" class="btn btn-outline">Explore Packages</a>
-            </div>
-
-            <div class="hero-stats">
-                <div class="stat-item">
-                    <strong>100%</strong>
-                    <span>Local Expertise</span>
+        <section class="hero home-hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-compass"></i> Locally guided. Made for you.</span>
+                <h1>Come for the turquoise sea.<br><span>Leave with a story.</span></h1>
+                <p>Welcome to Zanzibar, where spice-scented lanes meet warm Indian Ocean waters. Discover the island at your own pace with a local team that makes every day feel personal.</p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Plan Your Zanzibar Trip</a>
+                    <a href="tours.html" class="btn btn-outline">Find Your Island Experience <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
-                <div class="stat-item">
-                    <strong>24/7</strong>
-                    <span>Airport Pickups</span>
-                </div>
-                <div class="stat-item">
-                    <strong>5.0 <i class="fa-solid fa-star"></i></strong>
-                    <span>Guest Satisfaction</span>
+                <div class="hero-stats">
+                    <div class="stat-item"><strong><i class="fa-solid fa-map-location-dot"></i></strong><span>Local island knowledge</span></div>
+                    <div class="stat-item"><strong><i class="fa-solid fa-car-side"></i></strong><span>Easy hotel pickups</span></div>
+                    <div class="stat-item"><strong><i class="fa-solid fa-heart"></i></strong><span>Experiences made personal</span></div>
                 </div>
             </div>
-        </div>
-    </section>
+            <a href="#experiences" class="hero-scroll" aria-label="Scroll to experiences"><i class="fa-solid fa-arrow-down"></i></a>
+        </section>
 
-    <section class="section" aria-labelledby="featured-tours-title">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">A taste of the island</span>
-                <h2 id="featured-tours-title">Featured Tours &amp; Safaris</h2>
-                <p>Start with a few of our most-loved Zanzibar experiences.</p>
-            </div>
-            <div class="grid-3">
-                <article class="card tour-card">
-                    <div class="card-img">
-                        <img src="image/picha-zangu-01.jpg" alt="Nakupenda Sandbank and Prison Island">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-subtitle">Ocean excursion</span>
-                        <h3>Nakupenda &amp; Prison Island</h3>
-                        <p>Spend a day on the white sandbank and meet Prison Island's giant tortoises.</p>
-                        <a href="tours.html#nakupenda" class="link-more">Explore this tour <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="card tour-card">
-                    <div class="card-img">
-                        <img src="image/picha-zangu-02.jpg" alt="Zanzibar spice farm tour">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-subtitle">Island culture</span>
-                        <h3>Zanzibar Spice Tour</h3>
-                        <p>Discover local spices, tropical fruit, and traditional Swahili cooking.</p>
-                        <a href="tours.html#spice-tour" class="link-more">Explore this tour <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <article class="card tour-card">
-                    <div class="card-img">
-                        <img src="image/picha-zangu-04.jpg" alt="Tanzania mainland safari">
-                    </div>
-                    <div class="card-body">
-                        <span class="card-subtitle">Wildlife adventure</span>
-                        <h3>Tanzania Mainland Safari</h3>
-                        <p>Ask us about safari trips to Serengeti, Ngorongoro, and Mikumi.</p>
-                        <a href="tours.html#popular-tours" class="link-more">Explore this safari <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                </article>
-            </div>
-            <div class="section-cta">
-                <a class="btn btn-primary" href="tours.html">See All Tours &amp; Safaris</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="section section-alt" aria-labelledby="featured-services-title">
-        <div class="container">
-            <div class="section-header">
-                <h2 id="featured-services-title">A Few of Our Services</h2>
-                <p>Reliable transport options to make getting around Zanzibar simple.</p>
-            </div>
-            <div class="home-service-grid">
-                <article class="home-service-card">
-                    <h3>Airport &amp; Ferry Transfers</h3>
-                    <p>Meet-and-greet pickups from the airport or Stone Town ferry terminal to your hotel.</p>
-                </article>
-                <article class="home-service-card">
-                   
-                    <h3>Private Cars &amp; Group Vans</h3>
-                    <p>Comfortable rides for couples, families, and groups travelling around the island.</p>
-                </article>
-                <article class="home-service-card">
-                    <h3>Boat &amp; Dhow Charters</h3>
-                    <p>Arrange boat transport for island excursions and coastal adventures.</p>
-                </article>
-            </div>
-            <div class="section-cta">
-                <a class="btn btn-gold" href="transport.html">See All Transport Services</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="section booking-section" id="booking">
-        <div class="container">
-            <div class="booking-wrapper">
-                <div class="booking-info">
-                    <span class="section-tag">Fast & Direct Confirmation</span>
-                    <h2>Request a Tour / Transfer / Booking</h2>
-                    <p>Fill in your details below and send your request directly to our WhatsApp!</p>
-
-                    <ul class="booking-perks">
-                        <li><i class="fa-solid fa-circle-check"></i> Instant response directly from Yahya's local team</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Flexible hotel pickup across all Zanzibar beaches</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Private & group packages tailored to your schedule</li>
-                        <li><i class="fa-solid fa-circle-check"></i> Direct WhatsApp: <strong>+255 658 443 203</strong></li>
-                    </ul>
+        <section class="section" id="experiences" aria-labelledby="featured-tours-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Find your kind of island day</span>
+                    <h2 id="featured-tours-title">A few ways to fall for Zanzibar</h2>
+                    <p>From calm mornings on the water to lively streets rich with history, choose the experience that feels like you.</p>
                 </div>
+                <div class="grid-3 home-tour-grid">
+                    <article class="card tour-card">
+                        <div class="card-img"><img src="image/tour/Nakupenda%20Sandbank.jpeg" alt="Clear water and white sand at Nakupenda Sandbank" loading="lazy"><span class="card-badge">Ocean escape</span></div>
+                        <div class="card-body"><span class="card-subtitle">A day on the water</span><h3>Nakupenda Sandbank</h3><p>Sail from Stone Town to a beautiful white-sand shoal. Swim in clear water, relax beneath the sun, and savour a fresh seafood lunch with tropical fruit.</p><a href="tours.html#nakupenda" class="link-more">Discover this tour <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="card tour-card">
+                        <div class="card-img"><img src="image/tour/prison_island.jpeg" alt="Giant tortoises on Prison Island" loading="lazy"><span class="card-badge gold">Island &amp; wildlife</span></div>
+                        <div class="card-body"><span class="card-subtitle">A short boat ride away</span><h3>Prison Island</h3><p>Cross the water to historic Changuu Island. Explore its storied landmarks, meet the famous Aldabra giant tortoises, and take in the ocean views.</p><a href="tours.html#prison-island" class="link-more">Discover this tour <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="card tour-card">
+                        <div class="card-img"><img src="image/tour/spice_farm.jpg" alt="Tropical spices growing on a Zanzibar farm" loading="lazy"><span class="card-badge">Island flavours</span></div>
+                        <div class="card-body"><span class="card-subtitle">Meet the Spice Island</span><h3>Spice Farm Experience</h3><p>Follow the fragrance of cloves, cinnamon, and other island-grown treasures on a guided walk through a local farm, with fresh fruit and stories along the way.</p><a href="tours.html#spice-farm" class="link-more">Discover this tour <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="card tour-card">
+                        <div class="card-img"><img src="image/tour/Stone%20Town%20City%20Tour.jpeg" alt="Historic architecture in Stone Town" loading="lazy"><span class="card-badge">Culture &amp; heritage</span></div>
+                        <div class="card-body"><span class="card-subtitle">Stories in every street</span><h3>Stone Town Walk</h3><p>Wander narrow lanes with a local guide, noticing carved doors, bustling markets, and the many cultural influences that make this UNESCO-listed town unique.</p><a href="tours.html#stone-town" class="link-more">Discover this tour <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="card tour-card">
+                        <div class="card-img"><img src="image/tour/jozani.jpg" alt="Green forest on a Jozani forest walk" loading="lazy"><span class="card-badge gold">Nature &amp; wildlife</span></div>
+                        <div class="card-body"><span class="card-subtitle">Into the island forest</span><h3>Jozani Forest</h3><p>Step beneath the forest canopy, look for Zanzibar’s red colobus monkeys, and explore a different side of the island with an expert local guide.</p><a href="tours.html#jozani" class="link-more">Discover this tour <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="card tour-card">
+                        <div class="card-img"><img src="image/tour/safari-blue.jpeg" alt="Traditional dhow sailing on a Safari Blue excursion" loading="lazy"><span class="card-badge">Sail &amp; snorkel</span></div>
+                        <div class="card-body"><span class="card-subtitle">A full day on the ocean</span><h3>Safari Blue</h3><p>Sail the Menai Bay waters aboard a traditional dhow, with time to swim, snorkel, pause on sandbanks, and enjoy a relaxed island-style lunch.</p><a href="tours.html#safari-blue" class="link-more">Discover this tour <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                </div>
+                <div class="section-cta"><a class="btn btn-primary" href="tours.html">Explore All Island Tours <i class="fa-solid fa-arrow-right"></i></a></div>
+            </div>
+        </section>
 
-                <form class="booking-form" id="whatsappBookingForm">
-                    <div class="form-group">
-                        <label for="fullName">Your Full Name</label>
-                        <input type="text" id="fullName" placeholder="Your Full Name" required>
+        <section class="section section-alt why-section" id="about" aria-labelledby="why-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Good people. Thoughtful journeys.</span>
+                    <h2 id="why-title">See Zanzibar with people who call it home</h2>
+                    <p>Travel feels better when you know what to expect. We bring local know-how, clear communication, and a warm welcome to every outing.</p>
+                </div>
+                <div class="why-grid">
+                    <article class="why-card"><span class="why-icon"><i class="fa-solid fa-compass"></i></span><h3>Rooted in local knowledge</h3><p>Hear the stories behind the landmarks and discover the everyday island life that makes Zanzibar more than a postcard.</p></article>
+                    <article class="why-card"><span class="why-icon"><i class="fa-solid fa-comments"></i></span><h3>Clear, personal planning</h3><p>Tell us what you enjoy and we will help you choose a suitable experience, pickup, and pace. Ask questions directly with our team.</p></article>
+                    <article class="why-card"><span class="why-icon"><i class="fa-solid fa-route"></i></span><h3>Flexible island days</h3><p>Enjoy private and group options, convenient hotel pickups, and thoughtful coordination so you can spend less time figuring things out.</p></article>
+                    <article class="why-card"><span class="why-icon"><i class="fa-solid fa-handshake-angle"></i></span><h3>A warm welcome, all the way</h3><p>From your first message to the journey home, we aim to make you feel looked after with attentive local service and straightforward support.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services-section" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">More than a tour</span>
+                    <h2 id="services-title">The little details, taken care of</h2>
+                    <p>Get where you need to go and make the most of your time, with practical services from a team that knows the island.</p>
+                </div>
+                <div class="home-service-grid">
+                    <article class="home-service-card"><span class="service-icon"><i class="fa-solid fa-plane-arrival"></i></span><h3>Airport &amp; hotel transfers</h3><p>Arrange a straightforward pickup between the airport, ferry terminal, your hotel, and destinations across the island.</p><a class="link-more" href="transport.html">Explore transport <i class="fa-solid fa-arrow-right"></i></a></article>
+                    <article class="home-service-card"><span class="service-icon"><i class="fa-solid fa-van-shuttle"></i></span><h3>Private cars &amp; group vans</h3><p>Choose convenient transport for couples, families, and groups, with room to travel comfortably together.</p><a class="link-more" href="transport.html">Explore transport <i class="fa-solid fa-arrow-right"></i></a></article>
+                    <article class="home-service-card"><span class="service-icon"><i class="fa-solid fa-sailboat"></i></span><h3>Boat &amp; dhow excursions</h3><p>Set out along the coast, visit nearby islands, or enjoy a day exploring the turquoise Indian Ocean.</p><a class="link-more" href="tours.html">Browse ocean tours <i class="fa-solid fa-arrow-right"></i></a></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section booking-section" id="booking" aria-labelledby="booking-title">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <div class="booking-info">
+                        <span class="section-tag">Your island story starts here</span>
+                        <h2 id="booking-title">Tell us what you have in mind</h2>
+                        <p>Share a few details and your request will open in WhatsApp, ready to send directly to our local team. We will help you plan the next step.</p>
+                        <ul class="booking-perks">
+                            <li><i class="fa-solid fa-circle-check"></i> Friendly, direct communication</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Hotel pickup and transfer coordination</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Private and group experiences</li>
+                            <li><i class="fa-brands fa-whatsapp"></i> <strong>+255 658 443 203</strong></li>
+                        </ul>
                     </div>
-
-                    <div class="form-group">
-                        <label for="tourSelect">Select a Tour, Safari or Transport</label>
-                        <select id="tourSelect" required>
-                            <option value="" disabled selected>Select a Tour, Safari or Transport</option>
-                            <option value="Nakupenda Sandbank & Prison Island">Nakupenda Sandbank & Prison Island</option>
-                            <option value="Zanzibar Spice Tour & Cooking Experience">Zanzibar Spice Tour & Cooking Experience</option>
-                            <option value="Stone Town City Tour">Stone Town City Tour</option>
-                            <option value="Tanzania Mainland Safari (Serengeti / Ngorongoro / Mikumi)">Tanzania Mainland Safari (Serengeti / Ngorongoro / Mikumi)</option>
-                            <option value="Airport / Hotel Transport & Transfer (Usafiri)">Airport / Hotel Transport & Transfer (Usafiri)</option>
-                            <option value="Private Boat & Dhow Charter">Private Boat & Dhow Charter</option>
-                            <option value="Custom Multi-Day Zanzibar Package">Custom Multi-Day Zanzibar Package</option>
-                        </select>
-                    </div>
-
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="tourDate">Preferred Date (mm/dd/yyyy)</label>
-                            <input type="date" id="tourDate" required>
+                    <form class="booking-form" id="whatsappBookingForm">
+                        <div class="form-group"><label for="fullName">Your name</label><input type="text" id="fullName" name="fullName" placeholder="How should we address you?" autocomplete="name" required></div>
+                        <div class="form-group"><label for="tourSelect">What would you like to experience?</label>
+                            <select id="tourSelect" name="tour" required>
+                                <option value="" disabled selected>Choose a tour or service</option>
+                                <option value="Dolphin Watching">Dolphin Watching</option>
+                                <option value="Jozani Forest">Jozani Forest</option>
+                                <option value="Nakupenda Sandbank Tour">Nakupenda Sandbank</option>
+                                <option value="Prison Island Tour">Prison Island</option>
+                                <option value="Pungume Island">Pungume Island</option>
+                                <option value="Safari Blue">Safari Blue</option>
+                                <option value="Zanzibar Spice Farm Tour">Spice Farm Experience</option>
+                                <option value="Stone Town City Tour">Stone Town Walk</option>
+                                <option value="The Rock Restaurant">The Rock Restaurant</option>
+                                <option value="Airport / Hotel Transfer">Airport / Hotel Transfer</option>
+                                <option value="Custom Zanzibar Experience">Something else / custom trip</option>
+                            </select>
                         </div>
-
-                        <div class="form-group">
-                            <label for="guestsCount">Number of Guests / Passengers</label>
-                            <input type="number" id="guestsCount" min="1" max="50" placeholder="Number of Guests / Passengers" required>
+                        <div class="form-row">
+                            <div class="form-group"><label for="tourDate">Preferred date</label><input type="date" id="tourDate" name="date" required></div>
+                            <div class="form-group"><label for="guestsCount">Number of guests</label><input type="number" id="guestsCount" name="guests" min="1" max="50" placeholder="e.g. 2" required></div>
                         </div>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="specialNotes">Pickup Details & Requests</label>
-                        <textarea id="specialNotes" rows="3" placeholder="Hotel pickup/drop-off location, flight time, or special requests?"></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-whatsapp">
-                        <i class="fa-brands fa-whatsapp"></i> Send Request via WhatsApp
-                    </button>
-                </form>
+                        <div class="form-group"><label for="specialNotes">Hotel, pickup details or questions <span>(optional)</span></label><textarea id="specialNotes" name="notes" rows="3" placeholder="Tell us where you are staying or anything else we should know"></textarea></div>
+                        <button type="submit" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Send a WhatsApp enquiry</button>
+                        <p class="form-note"><i class="fa-solid fa-lock"></i> Your details are used only to prepare this enquiry.</p>
+                    </form>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
     </main>
+
     <footer class="footer">
         <div class="container footer-grid">
             <div class="footer-brand">
-                <div class="footer-logo">
-                    <span class="footer-logo-icon"><i class="fa-solid fa-compass"></i></span>
-                    <div>
-                        <strong>YAHYA</strong>
-                        <span>TOUR &amp; SAFARI ZANZIBAR</span>
-                    </div>
-                </div>
-                <p>Discover Zanzibar and Tanzania through unforgettable tours, private transfers, and authentic local adventures.</p>
+                <a class="footer-logo" href="index.html"><img src="image/logo3.png" alt=""><span><strong>YAHYA</strong><span>TOUR &amp; SAFARI ZANZIBAR</span></span></a>
+                <p>Discover the warmth, wild beauty, and rich heritage of Zanzibar through local tours, comfortable transfers, and experiences to remember.</p>
             </div>
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <a href="index.html">Home</a>
-                <a href="tours.html">Tours &amp; Safari</a>
-                <a href="transport.html">Transport</a>
-                <a href="gallery.html">Gallery</a>
-            </div>
-            <div class="footer-contact">
-                <h3>Contact Us</h3>
-                <a href="https://wa.me/255658443203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>+255 658 443 203</span></a>
-                <p><i class="fa-solid fa-location-dot"></i><span>Stone Town, Zanzibar, Tanzania</span></p>
-                <p><i class="fa-solid fa-clock"></i><span>Available 24 hours / 7 days</span></p>
-            </div>
+            <div class="footer-links"><h3>Explore</h3><a href="index.html">Home</a><a href="tours.html">Island tours</a><a href="transport.html">Transport</a><a href="#about">About us</a><a href="#booking">Make an enquiry</a></div>
+            <div class="footer-contact" id="contact"><h3>Get in touch</h3><a href="https://wa.me/255658443203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>+255 658 443 203</span></a><p><i class="fa-solid fa-location-dot"></i><span>Stone Town, Zanzibar, Tanzania</span></p><p><i class="fa-solid fa-clock"></i><span>Contact us any time</span></p></div>
         </div>
-        <div class="container footer-bottom">
-            <p>&copy; 2026 YAHYA TOUR &amp; SAFARI ZANZIBAR. All Rights Reserved.</p>
-            <a href="#">Back to top <i class="fa-solid fa-arrow-up"></i></a>
-        </div>
+        <div class="container footer-bottom"><p>&copy; 2026 Yahya Tour &amp; Safari Zanzibar. All rights reserved.</p><a href="#home">Back to top <i class="fa-solid fa-arrow-up"></i></a></div>
     </footer>
-    <a href="https://wa.me/255658443203?text=Hello%20Yahya%20Tour%20%26%20Safari!%20I%20would%20like%20to%20inquire%20about%20a%20tour%20in%20Zanzibar." class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i><span>Chat With Us</span>
-    </a>
+    <a href="https://wa.me/255658443203?text=Hello%20Yahya%20Tour%20%26%20Safari!%20I%20would%20like%20to%20plan%20a%20Zanzibar%20experience." class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with Yahya Tour & Safari on WhatsApp"><i class="fa-brands fa-whatsapp"></i><span>Chat with us</span></a>
     <script src="sceipt.js"></script>
 </body>
 </html>

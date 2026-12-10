@@ -3,393 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tours &amp; Safari | Yahya Tour &amp; Safari Zanzibar</title>
+    <meta name="description" content="Explore Zanzibar tours with Yahya Tour & Safari: Stone Town, spice farms, island escapes, forest walks, dhow sailing and more, guided by local hosts.">
+    <meta name="theme-color" content="#053B50">
+    <title>Zanzibar Tours &amp; Island Experiences | Yahya Tour &amp; Safari</title>
+    <link rel="icon" type="image/png" href="image/logo3.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>    <div class="top-bar">
+<body>
+    <div class="top-bar">
         <div class="container top-bar-inner">
             <span><i class="fa-solid fa-location-dot"></i> Stone Town, Zanzibar, Tanzania</span>
-            <span><i class="fa-brands fa-whatsapp"></i> 24/7 Instant Booking: +255 658 443 203</span>
+            <a href="https://wa.me/255658443203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Local help, whenever you need it: +255 658 443 203</a>
         </div>
     </div>
     <header class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="index.html" class="logo">
-                <span class="logo-icon"><i class="fa-solid fa-compass"></i></span>
-                <div class="logo-text"><span class="brand-main">YAHYA WZ</span><span class="brand-sub"> ADVENTURES & SAFARIS</span></div>
+            <a href="index.html" class="logo" aria-label="Yahya Tour & Safari home">
+                <img class="brand-logo" src="image/logo3.png" alt="Yahya Tour &amp; Safari Zanzibar">
+                <span class="logo-text"><span class="brand-main">YAHYA</span><span class="brand-sub">TOUR &amp; SAFARI</span></span>
             </a>
             <nav class="nav-links" id="navLinks" aria-label="Main navigation">
                 <a href="index.html">Home</a>
-                <a href="tours.html">Tours &amp; Safari</a>
+                <a href="tours.html" aria-current="page">Tour</a>
+                <a href="index.html#contact">Contact</a>
                 <a href="transport.html">Transport</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="index.html#booking" class="btn-nav">Book Now</a>
+                <a href="index.html#about">About Us</a>
             </nav>
-            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
     </header>
+
     <main>
-<section class="section" id="popular-tours">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Top Rated Experiences</span>
-                <h2>Popular Tours & Safaris</h2>
-                <p>Handcrafted island excursions and wildlife safaris designed for unforgettable memories.</p>
+        <section class="tour-hero">
+            <div class="tour-hero-shade"></div>
+            <div class="container tour-hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-sun"></i> One island. A thousand ways to explore.</span>
+                <h1>Find the Zanzibar<br><span>that speaks to you.</span></h1>
+                <p>Swim into the Indian Ocean, wander a centuries-old town, or follow a local guide into the forest. Browse our experiences and let us help you shape a day you will remember.</p>
+                <a class="btn btn-primary" href="#island-tours">Explore the experiences <i class="fa-solid fa-arrow-down"></i></a>
             </div>
+        </section>
 
-            <div class="grid-4">
-                <!-- Card 1 -->
-                <article class="card tour-card">
-                    <div class="card-img">
-                        <img src="image/picha-zangu-01.jpg" alt="Nakupenda Sandbank & Prison Island">
-                        <span class="card-badge">Best Seller</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="card-subtitle">Nakupenda Sandbank & Prison Island</span>
-                        <h3>Nakupenda & Prison Island</h3>
-                        <p>Relax on the white sandbank surrounded by turquoise waters, enjoy fresh seafood & fruits, and visit giant tortoises on Prison Island.</p>
-                        <div class="card-footer">
-                            <a href="#nakupenda" class="link-more">View Details <i class="fa-solid fa-arrow-right"></i></a>
-                            <button class="btn-book-mini" data-tour="Nakupenda Sandbank & Prison Island">Book</button>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Card 2 -->
-                <article class="card tour-card">
-                    <div class="card-img">
-                        <img src="image/picha-zangu-02.jpg" alt="Zanzibar Spice Farm Tour">
-                        <span class="card-badge gold">Cultural</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="card-subtitle">Zanzibar Spice Farm Tour</span>
-                        <h3>Zanzibar Spice Tour</h3>
-                        <p>Walk through aromatic spice plantations, taste fresh coconuts, try traditional Swahili cooking, and shop organic local spices.</p>
-                        <div class="card-footer">
-                            <a href="#spice-tour" class="link-more">View Details <i class="fa-solid fa-arrow-right"></i></a>
-                            <button class="btn-book-mini" data-tour="Zanzibar Spice Tour & Cooking Experience">Book</button>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Card 3 -->
-                <article class="card tour-card">
-                    <div class="card-img">
-                        <img src="image/picha-zangu-03.jpg" alt="Stone Town City Tour">
-                        <span class="card-badge">UNESCO Heritage</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="card-subtitle">Stone Town City Tour</span>
-                        <h3>Stone Town City Tour</h3>
-                        <p>Explore Zanzibar's historic alleys, carved doors, Darajani market, and heritage landmarks.</p>
-                        <div class="card-footer">
-                            <a href="#stone-town" class="link-more">View Details <i class="fa-solid fa-arrow-right"></i></a>
-                            <button class="btn-book-mini" data-tour="Stone Town City Tour">Book</button>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Card 4 -->
-                <article class="card tour-card">
-                    <div class="card-img">
-                        <img src="image/picha-zangu-04.jpg" alt="Tanzania Mainland Safari">
-                        <span class="card-badge gold">Big Five</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="card-subtitle">Tanzania Mainland Safari</span>
-                        <h3>Tanzania Mainland Safari</h3>
-                        <p>Experience the Big Five in Serengeti, Ngorongoro Crater, and Mikumi National Park.</p>
-                        <div class="card-footer">
-                            <a href="#booking" class="link-more">Inquire Now <i class="fa-solid fa-arrow-right"></i></a>
-                            <button class="btn-book-mini" data-tour="Tanzania Mainland Safari (Serengeti / Ngorongoro / Mikumi)">Book</button>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-<section class="section section-alt" id="nakupenda">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Full-Day Ocean Excursion</span>
-                <h2>Nakupenda Sandbank & Prison Island</h2>
-                <p>Spend an unforgettable day between the pristine Nakupenda sandbank with fresh seafood & tropical fruits and Prison Island's famous giant tortoises.</p>
-            </div>
-
-            <div class="grid-3">
-                <div class="feature-card">
-                    <img src="image/picha-zangu-05.jpg" alt="Nakupenda Sandbank Aerial View">
-                    <div class="feature-content">
-                        <small>Nakupenda Sandbank Aerial View</small>
-                        <h3>Nakupenda Sandbank</h3>
-                        <p>Step onto a pure white sandbar in the middle of crystal-clear turquoise ocean waters ideal for swimming, sunbathing, and beach photos.</p>
-                    </div>
+        <section class="section tour-list-section" id="island-tours">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Experiences, guided by locals</span>
+                    <h2>Choose your island adventure</h2>
+                    <p>Every experience has its own rhythm. Read what each one offers, then send us your preferred date and we will help with the details.</p>
                 </div>
-
-                <div class="feature-card">
-                    <img src="image/picha-zangu-06.jpg" alt="Fresh Seafood Platter at Nakupenda">
-                    <div class="feature-content">
-                        <small>Fresh Seafood Platter at Nakupenda</small>
-                        <h3>Fresh Coastal Seafood Platter</h3>
-                        <p>Savor freshly prepared octopus, calamari, prawns, and local coastal dishes served right by the shoreline.</p>
-                    </div>
+                <div class="tour-list-grid">
+                    <article class="tour-list-card" id="dolphin-watching">
+                        <div class="tour-list-image"><img src="image/tour/dolphin.jpeg" alt="Dolphin excursion in Zanzibar waters" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-water"></i> Ocean wildlife</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">A mindful morning at sea</span><h2>Dolphin Watching</h2><p>Set out along Zanzibar’s southern coast in search of dolphins in their natural ocean home. The boat ride itself is part of the experience: feel the sea breeze, watch the coastline recede, and take in the changing colours of the Indian Ocean. Sightings are never guaranteed, and these are wild animals, so your guide can help keep a respectful distance and follow responsible viewing practices. Ask us about sea conditions, departure arrangements, and how to prepare for a comfortable trip.</p><a class="btn btn-tour-book" href="index.html?tour=Dolphin%20Watching#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="tour-list-card" id="jozani">
+                        <div class="tour-list-image"><img src="image/tour/jozani.jpg" alt="Lush forest trail in Jozani" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-leaf"></i> Forest &amp; wildlife</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">A quieter side of Zanzibar</span><h2>Jozani Forest</h2><p>Trade the beach for a walk beneath a canopy of tropical trees in Jozani, Zanzibar’s best-known forest. With a local guide, look for the island’s distinctive red colobus monkeys, notice the plants and birds along the way, and learn how this natural habitat is cared for. The pace is unhurried and the scenery changes from shaded woodland to coastal mangroves, making this a memorable outing for curious nature lovers. Bring comfortable walking shoes and a little time to slow down.</p><a class="btn btn-tour-book" href="index.html?tour=Jozani%20Forest#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="tour-list-card" id="nakupenda">
+                        <div class="tour-list-image"><img src="image/tour/Nakupenda%20Sandbank.jpeg" alt="White sand and brilliant blue water at Nakupenda" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-umbrella-beach"></i> Sandbank escape</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">Sea, sand &amp; island flavours</span><h2>Nakupenda Sandbank</h2><p>Leave the bustle of Stone Town by boat and spend time on Nakupenda’s bright white sand, surrounded by clear, shallow water. Swim, stretch out in the sun, or simply take in the view as the tide shapes the sandbank around you. The outing is often paired with a freshly prepared seafood lunch and seasonal tropical fruit, turning a beach visit into a relaxed day by the sea. Ask about departure and return timing, which can vary with the tides and weather.</p><a class="btn btn-tour-book" href="index.html?tour=Nakupenda%20Sandbank%20Tour#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="tour-list-card" id="prison-island">
+                        <div class="tour-list-image"><img src="image/tour/prison_island.jpeg" alt="Aldabra giant tortoise at Changuu, also known as Prison Island" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-landmark"></i> History &amp; nature</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">A short crossing from Stone Town</span><h2>Prison Island</h2><p>Hop aboard a boat to Changuu Island, widely known as Prison Island, and discover a small island with a layered past and a beautiful coastal setting. Walk among historic buildings, learn how the island’s purpose changed over time, and visit the sanctuary where Aldabra giant tortoises are cared for. There is also time to pause by the water and appreciate the view back toward Stone Town. We can help arrange a boat crossing and discuss combining the visit with other nearby experiences.</p><a class="btn btn-tour-book" href="index.html?tour=Prison%20Island%20Tour#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="tour-list-card" id="pungume">
+                        <div class="tour-list-image"><img src="image/tour/pungume.jpg" alt="Ocean and island scenery near Pungume" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-water"></i> Island &amp; ocean</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">A day beyond the shoreline</span><h2>Pungume Island</h2><p>Spend time exploring the quieter seascapes around Pungume, where the appeal is as much the journey over the water as the destination itself. Depending on the day’s conditions and your arrangements, the outing can include time to swim, relax on the shore, and enjoy a fresh meal by the ocean. The coastal setting makes it a lovely choice for travellers looking for a more peaceful change of pace. Let us know where you are staying and what kind of day you have in mind so we can talk through the options.</p><a class="btn btn-tour-book" href="index.html?tour=Pungume%20Island#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="tour-list-card" id="safari-blue">
+                        <div class="tour-list-image"><img src="image/tour/safari-blue.jpeg" alt="Dhow sailing on Safari Blue in Menai Bay" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-sailboat"></i> Dhow &amp; snorkel</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">A full day on Menai Bay</span><h2>Safari Blue</h2><p>Sail aboard a traditional dhow through the Menai Bay conservation area, where turquoise water, islands, and shifting sandbanks set the scene for a full day out. Depending on the route and sea conditions, there may be chances to snorkel, swim, relax ashore, and enjoy a seafood lunch with fresh fruit. Your time on the water is part of the adventure, with coastal views all around. Ask us what the day’s schedule includes, what to bring, and how pickup can be arranged from your accommodation.</p><a class="btn btn-tour-book" href="index.html?tour=Safari%20Blue#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="tour-list-card" id="spice-farm">
+                        <div class="tour-list-image"><img src="image/tour/spice_farm.jpg" alt="Spice plants growing on a Zanzibar farm" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-seedling"></i> Culture &amp; flavour</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">Discover the island’s fragrant heritage</span><h2>Spice Farm Experience</h2><p>See why Zanzibar is known as the Spice Island on a guided visit to a local farm. Learn how familiar favourites such as cloves, cinnamon, and other aromatic plants grow, and discover their place in local food and daily life. Along the paths, your guide can introduce tropical fruit and the traditions behind the harvest, with opportunities to see, smell, and taste the island’s flavours. It is an engaging way to understand Zanzibar beyond the coastline and to meet the land that has shaped its story.</p><a class="btn btn-tour-book" href="index.html?tour=Zanzibar%20Spice%20Farm%20Tour#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="tour-list-card" id="stone-town">
+                        <div class="tour-list-image"><img src="image/tour/Stone%20Town%20City%20Tour.jpeg" alt="Historic stone architecture in Zanzibar's Stone Town" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-landmark"></i> UNESCO heritage</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">A living town shaped by many cultures</span><h2>Stone Town City Tour</h2><p>Get to know Stone Town on foot, where every turn reveals a new detail: intricately carved doors, coral-stone buildings, busy market stalls, and narrow lanes full of everyday life. A local guide brings context to the town’s Swahili, Arab, Indian, and European influences and helps you understand the landmarks as part of a living community. The walk can include notable historic sites and the lively Darajani Market, with time to ask questions and pause along the way. Wear comfortable shoes for the old town’s winding streets.</p><a class="btn btn-tour-book" href="index.html?tour=Stone%20Town%20City%20Tour#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
+                    <article class="tour-list-card" id="rock-restaurant">
+                        <div class="tour-list-image"><img src="image/tour/rock_restaurant.jpeg" alt="The Rock Restaurant on the Zanzibar coastline" loading="lazy"><span class="tour-list-badge"><i class="fa-solid fa-utensils"></i> Dining &amp; coast</span></div>
+                        <div class="tour-list-content"><span class="card-subtitle">A memorable table by the sea</span><h2>The Rock Restaurant</h2><p>Make time for one of Zanzibar’s most distinctive dining settings: The Rock, perched just offshore on the Michamvi coastline. The changing tide transforms the view, and the short approach over the water makes a meal here feel like part of the adventure. Savour the scenery and local seafood while enjoying a different perspective on the island’s east coast. Restaurant reservations and opening arrangements can vary, so contact us early if you would like help planning transport around a visit or pairing it with a nearby beach day.</p><a class="btn btn-tour-book" href="index.html?tour=The%20Rock%20Restaurant#booking">Ask about this experience <i class="fa-solid fa-arrow-right"></i></a></div>
+                    </article>
                 </div>
-
-                <div class="feature-card">
-                    <img src="image/picha-zangu-07.jpg" alt="Fresh Tropical Fruits on Nakupenda Beach">
-                    <div class="feature-content">
-                        <small>Fresh Tropical Fruits on Nakupenda Beach</small>
-                        <h3>Tropical Island Fruits</h3>
-                        <p>Refresh yourself with sweet watermelon, ripe pineapples, mangoes, bananas, and chilled drinks under beach shade.</p>
-                    </div>
-                </div>
-
-               <div class="feature-card">
-                    <img src="image/picha-zangu-08.jpg" alt="Beachside Lunch Feast with Guests">
-                    <div class="feature-content">
-                        <small>Beachside Lunch Feast with Guests</small>
-                        <h3>Beachside Lunch Experience</h3>
-                        <p>Enjoy generous island-style lunch spreads with grilled seafood, fries, and warm Zanzibar hospitality on the sand.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">dh
-              <img src="image/picha-zangu-10.jpg" alt="Grilled Seafood, Prawns & Salad Platter">
-                    <div class="feature-content">
-                        <small>Grilled Seafood, Prawns & Salad Platter</small>
-                        <h3>Grilled Seafood & Island Platter</h3>
-                        <p>Taste spiced grilled seafood, prawns, fresh vegetables, and crispy sides prepared for a memorable beach picnic.</p>
-                    </div>
-                </div>
-
-            <div class="feature-card">
-                    <img src="image/picha-zangu-01.jpg" alt="Giant Tortoise on Prison Island">
-                    <div class="feature-content">
-                        <small>Giant Tortoise on Prison Island</small>
-                        <h3>Prison Island Giant Tortoise</h3>
-                        <p>Meet the gentle Aldabra giant tortoises up close on Changuu (Prison Island), just a short boat ride from Stone Town.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card span-full-mobile">
-                    <img src="image/36309f7c-a893-4266-afcb-14f71f70af3c.jpg" alt="Group of Giant Tortoises at Prison Island">
-                    <div class="feature-content">
-                        <small>Group of Giant Tortoises at Prison Island</small>
-                        <h3>Tortoise Sanctuary & Island Walk</h3>
-                        <p>Stroll through the shaded sanctuary home to a large family of giant tortoises and enjoy peaceful coastal views.</p>
-                    </div>
+                <div class="tour-enquiry">
+                    <div><span class="section-tag">Not sure where to start?</span><h2>Let’s find your perfect day</h2><p>Tell us what you love, how many people are travelling, and where you are staying. We’ll help you choose an experience and arrange the practical details.</p></div>
+                    <a class="btn btn-primary" href="index.html#booking">Plan with our local team <i class="fa-brands fa-whatsapp"></i></a>
                 </div>
             </div>
-
-            <div class="section-cta">
-                <button class="btn btn-primary select-tour-btn" data-tour="Nakupenda Sandbank & Prison Island">
-                    <i class="fa-brands fa-whatsapp"></i> Book Nakupenda & Prison Island
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section: Zanzibar Spice Tour & Cooking Experience -->
-    <section class="section" id="spice-tour">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Aromatic Island Heritage</span>
-                <h2>Zanzibar Spice Tour & Cooking Experience</h2>
-                <p>Discover why Zanzibar is called the Spice Island! Smell, taste, and learn how cloves, vanilla, cinnamon, cardamom, and tropical fruits are grown and cooked.</p>
-            </div>
-
-            <div class="grid-4">
-                <div class="feature-card">
-                    <img src="image/a155c6fa-b0d4-433a-a704-646448d2f1ae.jpg" alt="Guests Wearing Palm Leaf Crowns on Spice Tour">
-                    <div class="feature-content">
-                        <small>Guests Wearing Palm Leaf Crowns on Spice Tour</small>
-                        <h3>Guided Spice Plantation Walk</h3>
-                        <p>Explore lush tropical farms with local guides who craft traditional palm-leaf crowns, ties, and hibiscus accessories for guests.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/5170118f-5e74-44b0-81e5-38111c59ee00.jpg" alt="Traditional Coconut Tree Climber">
-                    <div class="feature-content">
-                        <small>Traditional Coconut Tree Climber</small>
-                        <h3>Live Coconut Climbing Show</h3>
-                        <p>Watch our skilled local climber scale tall coconut palms effortlessly while singing traditional Swahili songs.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/88597898-e713-4d90-a399-fdd358b44e7e.jpg" alt="Fresh Young Coconut Tasting">
-                    <div class="feature-content">
-                        <small>Fresh Young Coconut Tasting</small>
-                        <h3>Fresh Young Coconut Tasting</h3>
-                        <p>Drink sweet fresh coconut water straight from the tree and taste soft, nutritious coconut flesh on the farm.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/a155c6fa-b0d4-433a-a704-646448d2f1ae.jpg" alt="Handcrafted Palm Leaf Hats and Baskets">
-                    <div class="feature-content">
-                        <small>Handcrafted Palm Leaf Hats and Baskets</small>
-                        <h3>Traditional Palm Leaf Crafts</h3>
-                        <p>Receive handmade palm-leaf hats, baskets, and floral keepsakes woven right before your eyes during the tour.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/bca17bf7-65a8-45c8-9e10-5e2b817a30ea.jpg" alt="Preparing Fresh Ingredients on Traditional Mat">
-                    <div class="feature-content">
-                        <small>Preparing Fresh Ingredients on Traditional Mat</small>
-                        <h3>Swahili Cooking Class Prep</h3>
-                        <p>Sit on traditional woven mats in the shade and learn how to prepare fresh vegetables, coconut milk, and island spices.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/c8fbc423-20ff-4960-af43-fef4be5e1e4a.jpg" alt="Group Hands-on Cooking Preparation">
-                    <div class="feature-content">
-                        <small>Group Hands-on Cooking Preparation</small>
-                        <h3>Interactive Group Cooking</h3>
-                        <p>Join friends and family in peeling, chopping, and seasoning authentic Zanzibar dishes from scratch.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/c50b1095-d8c5-4b09-9761-493ce84c8132.jpg" alt="Cooking Over Traditional Charcoal Stoves">
-                    <div class="feature-content">
-                        <small>Cooking Over Traditional Charcoal Stoves</small>
-                        <h3>Traditional Charcoal Stove Cooking</h3>
-                        <p>Cook aromatic spiced rice and coastal curries over traditional charcoal stoves (jiko) using freshly harvested spices.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/c4618fb8-6a00-4e0d-ab56-1ef52b9d2438.jpg" alt="Organic Packaged Zanzibar Spices and Oils">
-                    <div class="feature-content">
-                        <small>Organic Packaged Zanzibar Spices and Oils</small>
-                        <h3>Farm-Fresh Spices & Essential Oils</h3>
-                        <p>Browse and buy pure vanilla pods, cinnamon, cloves, saffron, masala blends, and natural aromatic spice oils.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="section-cta">
-                <button class="btn btn-gold select-tour-btn" data-tour="Zanzibar Spice Tour & Cooking Experience">
-                    <i class="fa-brands fa-whatsapp"></i> Book Spice Tour
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section: Stone Town City Tour -->
-    <section class="section section-alt" id="stone-town">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">UNESCO World Heritage Walk</span>
-                <h2>Stone Town City Tour</h2>
-                <p>Walk through the historic alleys of Zanzibar's UNESCO World Heritage Site and discover centuries of Swahili, Arab, Indian, and European heritage.</p>
-            </div>
-
-            <div class="grid-3">
-                <div class="feature-card">
-                    <img src="image/e6ad4dd7-1612-4af0-b384-7dee6dcd763d.jpg" alt="The Old Fort & House of Wonders">
-                    <div class="feature-content">
-                        <small>The Old Fort & House of Wonders</small>
-                        <h3>The Old Fort & House of Wonders</h3>
-                        <p>Explore the 17th-century Omani stone fortress (Ngome Kongwe) and the iconic ceremonial palace overlooking the waterfront.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/f8683cba-819c-4a44-b038-cecd75cb09c3.jpg" alt="Christ Church Anglican Cathedral">
-                    <div class="feature-content">
-                        <small>Christ Church Anglican Cathedral</small>
-                        <h3>Anglican Cathedral</h3>
-                        <p>Visit the historic cathedral built on the exact site of the former open slave market in the heart of Stone Town.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/fb2dfaac-bb94-4af8-b7b1-d3c573787929.jpg" alt="Historic Underground Slave Chambers">
-                    <div class="feature-content">
-                        <small>Historic Underground Slave Chambers</small>
-                        <h3>Underground Slave Chambers</h3>
-                        <p>Step inside the preserved stone holding rooms beneath St. Monica's to learn the poignant history of East Africa.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/picha-zangu-01.jpg" alt="Memory for the Slaves Monument">
-                    <div class="feature-content">
-                        <small>Memory for the Slaves Monument</small>
-                        <h3>Memory for the Slaves Monument</h3>
-                        <p>Reflect at the moving stone sculpture memorializing the abolition of the East African slave trade.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/picha-zangu-02.jpg" alt="Famous Carved Zanzibar Doors">
-                    <div class="feature-content">
-                        <small>Famous Carved Zanzibar Doors</small>
-                        <h3>Iconic Carved Zanzibar Doors</h3>
-                        <p>Admire the intricate floral carvings and brass studs on centuries-old wooden doors along narrow winding streets.</p>
-                    </div>
-                </div>
-
-                <div class="feature-card">
-                    <img src="image/picha-zangu-03.jpg" alt="Darajani Local Market">
-                    <div class="feature-content">
-                        <small>Darajani Local Market</small>
-                        <h3>Darajani Bazaar & Spice Market</h3>
-                        <p>Experience vibrant daily life, fresh tropical fruits, aromatic Zanzibar spices, and local street culture.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="section-cta">
-                <button class="btn btn-primary select-tour-btn" data-tour="Stone Town City Tour">
-                    <i class="fa-brands fa-whatsapp"></i> Book Stone Town City Tour
-                </button>
-            </div>
-        </div>
-    </section>
+        </section>
     </main>
+
     <footer class="footer">
         <div class="container footer-grid">
             <div class="footer-brand">
-                <div class="footer-logo">
-                    <span class="footer-logo-icon"><i class="fa-solid fa-compass"></i></span>
-                    <div><strong>YAHYA</strong><span>TOUR &amp; SAFARI ZANZIBAR</span></div>
-                </div>
-                <p>Discover Zanzibar and Tanzania through unforgettable tours, private transfers, and authentic local adventures.</p>
+                <a class="footer-logo" href="index.html"><img src="image/logo3.png" alt=""><span><strong>YAHYA</strong><span>TOUR &amp; SAFARI ZANZIBAR</span></span></a>
+                <p>Discover the warmth, wild beauty, and rich heritage of Zanzibar through local tours, comfortable transfers, and experiences to remember.</p>
             </div>
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <a href="index.html">Home</a>
-                <a href="tours.html">Tours &amp; Safari</a>
-                <a href="transport.html">Transport</a>
-                <a href="gallery.html">Gallery</a>
-            </div>
-            <div class="footer-contact">
-                <h3>Contact Us</h3>
-                <a href="https://wa.me/255658443203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>+255 658 443 203</span></a>
-                <p><i class="fa-solid fa-location-dot"></i><span>Stone Town, Zanzibar, Tanzania</span></p>
-                <p><i class="fa-solid fa-clock"></i><span>Available 24 hours / 7 days</span></p>
-            </div>
+            <div class="footer-links"><h3>Explore</h3><a href="index.html">Home</a><a href="tours.html">Island tours</a><a href="transport.html">Transport</a><a href="index.html#about">About us</a><a href="index.html#booking">Make an enquiry</a></div>
+            <div class="footer-contact" id="contact"><h3>Get in touch</h3><a href="https://wa.me/255658443203" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>+255 658 443 203</span></a><p><i class="fa-solid fa-location-dot"></i><span>Stone Town, Zanzibar, Tanzania</span></p><p><i class="fa-solid fa-clock"></i><span>Contact us any time</span></p></div>
         </div>
-        <div class="container footer-bottom">
-            <p>&copy; 2026 YAHYA TOUR &amp; SAFARI ZANZIBAR. All Rights Reserved.</p>
-            <a href="#">Back to top <i class="fa-solid fa-arrow-up"></i></a>
-        </div>
+        <div class="container footer-bottom"><p>&copy; 2026 Yahya Tour &amp; Safari Zanzibar. All rights reserved.</p><a href="#island-tours">Back to top <i class="fa-solid fa-arrow-up"></i></a></div>
     </footer>
-    <a href="https://wa.me/255658443203?text=Hello%20Yahya%20Tour%20%26%20Safari!%20I%20would%20like%20to%20inquire%20about%20a%20tour%20in%20Zanzibar." class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i><span>Chat With Us</span>
-    </a>
+    <a href="https://wa.me/255658443203?text=Hello%20Yahya%20Tour%20%26%20Safari!%20I%20would%20like%20to%20ask%20about%20a%20Zanzibar%20tour." class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with Yahya Tour & Safari on WhatsApp"><i class="fa-brands fa-whatsapp"></i><span>Chat with us</span></a>
     <script src="sceipt.js"></script>
 </body>
 </html>
